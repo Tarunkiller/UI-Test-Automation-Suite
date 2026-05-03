@@ -1,0 +1,15 @@
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local execution output
+reports/
+logs/
+
+# IDE / Editor configuration
+.vscode/
+.idea/
+.project
+.settings/

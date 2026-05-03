@@ -1,0 +1,9 @@
+{
+  "browser": "chrome",
+  "headless": true,
+  "implicit_wait": 10,
+  "explicit_wait": 15,
+  "environment": "test",
+  "base_url_sauce": "https://www.saucedemo.com/",
+  "base_url_search": "https://www.wikipedia.org/"
+}
